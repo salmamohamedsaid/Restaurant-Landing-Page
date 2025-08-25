@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Restaurant Landing Page</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header id="header" class="header">
+        <div class="container header__wrap">
+            <a class="logo" href="#">
+                <img src="assets/images/logo.png" alt="My Restaurant Logo" />
+            </a>
+
+            <nav class="nav" aria-label="Main Navigation">
+                <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+                    <span class="nav__bar"></span>
+                    <span class="nav__bar"></span>
+                    <span class="nav__bar"></span>
+                </button>
+                <ul id="navMenu" class="nav__list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contact" class="btn btn--primary header__reserve">Reserve</a>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <video class="hero__bg" autoplay muted loop playsinline>
+            <source src="assets/videos/p-1.mp4" type="video/mp4" />
+        </video>
+
+        <div class="hero__overlay"></div>
+
+        <div class="container hero__content reveal">
+            <h1 class="hero__title">Enjoy the Freshest<br/>Delicious Meals</h1>
+            <p class="hero__subtitle">Short introduction about the restaurant</p>
+            <a href="#menu" class="btn btn--light">View Menu</a>
+        </div>
+    </section>
+
+    <section id="why" class="section section--alt">
+        <div class="container">
+            <h2 class="section__title reveal">Why Choose Us</h2>
+
+            <div class="why reveal">
+                <article class="why__item">
+                    <img src="assets/icons/Fresh Ingredients.png" alt="Fresh Ingredients" />
+                    <h3>Fresh Ingredients</h3>
+                    <p>We source daily to ensure peak flavor in every bite.</p>
+                </article>
+
+                <article class="why__item">
+                    <img src="assets/icons/Signature Recipes.png" alt="Signature Recipes" />
+                    <h3>Signature Recipes</h3>
+                    <p>Unique dishes crafted by our talented chefs.</p>
+                </article>
+
+                <article class="why__item">
+                    <img src="assets/icons/Fast Delivery.png" alt="Fast Delivery" />
+                    <h3>Fast Delivery</h3>
+                    <p>Hot & fresh to your door—every time.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section">
+        <div class="container">
+            <h2 class="section__title reveal">Menu</h2>
+
+            <div class="filters reveal">
+                <button class="filter-btn is-active" data-category="all">All</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="main">Main</button>
+            </div>
+
+            <div class="menu-grid reveal">
+                <article class="menu-item" data-category="drinks">
+                    <img src="assets/images/Lemonade.jpg" alt="Drink">
+                    <div class="menu-item__info">
+                        <h3>Lemonade</h3>
+                        <span class="price">$5.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="drinks">
+                    <img src="assets/images/Mango.jpg" alt="Drink">
+                    <div class="menu-item__info">
+                        <h3>Mango</h3>
+                        <span class="price">$5.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="drinks">
+                    <img src="assets/images/Red Bull.jpg" alt="Drink">
+                    <div class="menu-item__info">
+                        <h3>Red Bull</h3>
+                        <span class="price">$9.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="drinks">
+                    <img src="assets/images/Tea.jpg" alt="Drink">
+                    <div class="menu-item__info">
+                        <h3>Tea</h3>
+                        <span class="price">$6.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="drinks">
+                    <img src="assets/images/Iced Coffee.jpg" alt="Drink">
+                    <div class="menu-item__info">
+                        <h3>Iced Coffee</h3>
+                        <span class="price">$5.50</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="drinks">
+                    <img src="assets/images/Latte.jpg" alt="Drink">
+                    <div class="menu-item__info">
+                        <h3>Latte</h3>
+                        <span class="price">$8.50</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="desserts">
+                    <img src="assets/images/Chocolate Cake.jpg" alt="Dessert">
+                    <div class="menu-item__info">
+                        <h3>Chocolate Cake</h3>
+                        <span class="price">$8.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="desserts">
+                    <img src="assets/images/Cheesecake.jpg" alt="Dessert">
+                    <div class="menu-item__info">
+                        <h3>Cheesecake</h3>
+                        <span class="price">$7.50</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="desserts">
+                    <img src="assets/images/Cookies.jpg" alt="Dessert">
+                    <div class="menu-item__info">
+                        <h3>Cookies</h3>
+                        <span class="price">$10.50</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="desserts">
+                    <img src="assets/images/Browni.jpg" alt="Dessert">
+                    <div class="menu-item__info">
+                        <h3>Browni</h3>
+                        <span class="price">$15.50</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="main">
+                    <img src="assets/images/Grilled Chicken.jpg" alt="Main">
+                    <div class="menu-item__info">
+                        <h3>Grilled Chicken</h3>
+                        <span class="price">$16.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="main">
+                    <img src="assets/images/Beef Steak.jpg" alt="Main">
+                    <div class="menu-item__info">
+                        <h3>Beef Steak</h3>
+                        <span class="price">$19.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="main">
+                    <img src="assets/images/Pizza.jpg" alt="Main">
+                    <div class="menu-item__info">
+                        <h3>Pizza</h3>
+                        <span class="price">$20</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="main">
+                    <img src="assets/images/Pink penne Pasta.jpg" alt="Main">
+                    <div class="menu-item__info">
+                        <h3>Pink penne Pasta</h3>
+                        <span class="price">$14.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="main">
+                    <img src="assets/images/Turkish Coffee.jpg" alt="Main">
+                    <div class="menu-item__info">
+                        <h3>Turkish Coffeea</h3>
+                        <span class="price">$19.00</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="main">
+                    <img src="assets/images/Rigatoni Chicken.jpg" alt="Main">
+                    <div class="menu-item__info">
+                        <h3>Pink penne Pasta</h3>
+                        <span class="price">$12.00</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="offers" class="section section--dark">
+        <div class="container offer reveal">
+            <div class="offer__media">
+                <img src="assets/images/ph-1.jpg" alt="Special Offer">
+            </div>
+            <div class="offer__content">
+                <h2>Special Offer</h2>
+                <p>Limited Time Offer</p>
+                <div id="countdown" class="countdown" aria-live="polite">-- : -- : --</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="testimonials">
+                <div class="testimonial is-active">
+                    <img src="assets/images/customer1.jpg" alt="Customer 1" class="testimonial__img">
+                    <p class="testimonial__text">“Great vibes, great dishes—highly recommended!”</p>
+                    <span class="testimonial__author">- Maya</span>
+                </div>
+
+                <div class="testimonial">
+                    <img src="assets/images/customer2.jpg" alt="Customer 2" class="testimonial__img">
+                    <p class="testimonial__text">“Delicious food and friendly staff!”</p>
+                    <span class="testimonial__author">- Salma</span>
+                </div>
+
+                <div class="testimonial">
+                    <img src="assets/images/customer3.jpg" alt="Customer 3" class="testimonial__img">
+                    <p class="testimonial__text">“A must-visit place, totally worth it.”</p>
+                    <span class="testimonial__author">- Sara</span>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="slider-btn prev">‹</button>
+                    <button class="slider-btn next">›</button>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3>Contact & Reservation</h3>
+                <form id="reservation-form" class="form">
+                    <input type="text" id="name" placeholder="Name" required />
+                    <input type="tel" id="phone" placeholder="Phone" required />
+                    <input type="date" id="date" required />
+                    <input type="number" id="people" placeholder="Number of People" min="1" required />
+                    <button type="submit" class="btn btn--primary">Reserve</button>
+                    <p class="form__msg" id="formMsg" aria-live="polite"></p>
+                </form>
+
+                <div class="map">
+                    <iframe
+                        title="Restaurant Location"
+                        src="https://maps.google.com/maps?q=Kuwait&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrap">
+            <ul class="footer__links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+            </ul>
+
+            <p class="footer__copy">© 2025 My Restaurant. All rights reserved.</p>
+
+            <div class="footer__social">
+                <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.png" alt="Facebook" /></a>
+                <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.png" alt="Instagram" /></a>
+                <a href="#" aria-label="X / Twitter"><img src="assets/icons/twitter.png" alt="Twitter" /></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
